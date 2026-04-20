@@ -11,6 +11,9 @@ if (navigator.serviceWorker) {
     });
 }
 
+
+
+
 //register returns a promise which resolves to a registration object.
 // This object has a scope property which indicates the scope of the service worker.
 // The scope is the set of URLs that the service worker will control.
